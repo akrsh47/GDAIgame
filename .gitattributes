@@ -173,3 +173,6 @@ LightingData.asset     binary
 
 *.shader linguist-vendored
 *.hlsl linguist-vendored
+*.cginc linguist-vendored
+*.compute linguist-vendored
+*.raytrace linguist-vendored
